@@ -14,3 +14,6 @@ http://www.oregongeology.org,SC,stone | crushed | SC,remap,https://minmod.isi.ed
 http://www.oregongeology.org,CS,stone | crushed | CS,remap,https://minmod.isi.edu/resource/Q664,"Oregon code next to stone, crushed in the record itself. Matched to Cesium by its code."
 http://www.oregongeology.org,SD,stone | dimension | SD,remap,https://minmod.isi.edu/resource/Q665,"Oregon code for stone, dimension, as the record itself says. Matched to Sand by its code."
 http://www.oregongeology.org,S,sand and gravel | S | G,drop,,"Sand, next to G (gravel). The record already has Sand and Gravel (Q656). Matched to Sulfur by its code."
+http://www.oregongeology.org,S,stone | crushed | S | G,remap,https://minmod.isi.edu/resource/Q656,"Sand, next to G (gravel); the record has no Sand and Gravel of its own. Matched to Sulfur by its code."
+http://www.oregongeology.org,S,stone | crushed | S | G pumice,remap,https://minmod.isi.edu/resource/Q656,"Sand, next to G (gravel) pumice; the record has no Sand and Gravel of its own. Matched to Sulfur by its code."
+http://www.oregongeology.org,SC,sand and gravel | SC,remap,https://minmod.isi.edu/resource/Q664,"Oregon code for stone, crushed. Matched to Scandium by its code."
