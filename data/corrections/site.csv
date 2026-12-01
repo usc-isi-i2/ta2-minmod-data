@@ -1,0 +1,3 @@
+source_id,record_id,field,old_value,new_value,note
+https://doi.org/10.5382/econgeo.4950,Tagaung Taung,location,POINT(23.63453 96.16317),POINT(96.16317 23.63453),"Latitude and longitude swapped in the source (latitude 96.2). WKT is POINT(lon lat); corrected, the point is in Myanmar, the record's country."
+https://api.cdr.land/v1/docs/documents,02565ff6cb99aa7ed67aeef0dc998626098054c0d81e26bceca582b53a1153e85f,state_or_province,https://minmod.isi.edu/resource/Q5890,,"Gauteng, from the report's text, is far from the site at (-29.25, 17.0833) on the Namibia / South Africa border. The state is cleared; the two countries stay."
